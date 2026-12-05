@@ -2,3 +2,4 @@ practice,task,version,run,who,model,effort,date,minutes,model_calls,tool_calls,t
 yes,sample,lean,1,Anna,claude-sonnet-5-5,high,2026-11-12,0.3,6,5,1,14,208650,0,16012,949,0.094431,0,no,no,,f1594576-2f0c-427b-a00a-8cc7fa71bc69
 no,expenses,original,1,Anna,claude-sonnet-5-5,high,2026-12-05,2.6,4,4,0,8,171008,0,40759,7325,0.253403,0,no,no,,22221250-6c42-451f-9676-7d00465d18e3
 no,expenses,original,2,Anna,claude-sonnet-5-5,high,2026-12-05,1.0,4,6,0,8,171387,0,39390,7696,0.251675,0,no,no,,3f7bd1e2-247d-4627-8501-c007b0cd0b82
+no,expenses,original,3,Anna,claude-sonnet-5-5,high,2026-12-05,1.1,4,5,0,8,171240,0,40867,6638,0.246988,0,no,no,,df3b27cb-7310-4ed0-bcc4-319ff7bada52
