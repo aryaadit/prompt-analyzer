@@ -1,0 +1,17 @@
+{
+  "name": "expenses-lean-2-anna",
+  "task": "expenses",
+  "version": "lean",
+  "run": 2,
+  "who": "Anna",
+  "started": "2026-12-05T16:42:13.593-05:00",
+  "finished": "2026-12-05T16:44:57.854-05:00",
+  "practice": false,
+  "prompt": "From expenses.csv and policy.md, write expense-summary.md with tables: total spend by category and by month, the top five people by spend, and every transaction that breaks the policy with the reason.",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "session_id": "ada4e517-2a82-4a02-b4d4-96ac9073d2c1",
+  "total_usd": 0.2311564,
+  "check_this": false,
+  "check_reasons": []
+}
