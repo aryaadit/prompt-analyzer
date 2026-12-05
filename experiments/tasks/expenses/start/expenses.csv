@@ -1,0 +1,302 @@
+date,employee,category,vendor,amount,note
+2026-07-01,Gus Novak,Meals,Sweetgreen,15.42,
+2026-07-02,Lucy Hart,Office supplies,Amazon,19.36,Desk lamp
+2026-07-02,Jade Wu,Software,Canva,16.00,Monthly seat
+2026-07-02,Kofi Mensah,Meals,Le Pain Quotidien,46.87,
+2026-07-02,Jade Wu,Ground transport,Amtrak,16.93,
+2026-07-03,Ben Cho,Ground transport,Amtrak,46.99,
+2026-07-03,Kofi Mensah,Software,Zoom,16.00,Monthly seat
+2026-07-04,Carla Diaz,Meals,Pret A Manger,43.38,
+2026-07-05,Ana Ruiz,Meals,Joe & The Juice,32.03,
+2026-07-05,Femi Ade,Meals,Sweetgreen,17.93,
+2026-07-06,Ella Grant,Meals,Pret A Manger,25.76,
+2026-07-06,Femi Ade,Meals,Dig,44.06,
+2026-07-06,Ana Ruiz,Meals,Cafe Grumpy,41.34,
+2026-07-07,Ben Cho,Meals,Panera Bread,18.79,
+2026-07-07,Dev Patel,Ground transport,Amtrak,62.41,
+2026-07-07,Ivan Petrov,Ground transport,Lyft,31.87,
+2026-07-07,Ivan Petrov,Travel - Flights,United,509.69,
+2026-07-07,Ben Cho,Meals,Panera Bread,12.55,
+2026-07-08,Dev Patel,Travel - Flights,JetBlue,402.47,
+2026-07-08,Dev Patel,Meals,Chipotle,35.70,
+2026-07-09,Ivan Petrov,Travel - Hotel,Hyatt Regency,300.00,One night
+2026-07-09,Femi Ade,Meals,Joe & The Juice,18.67,
+2026-07-09,Kofi Mensah,Travel - Hotel,Hyatt Place,190.27,One night
+2026-07-09,Kofi Mensah,Meals,Pret A Manger,11.67,
+2026-07-09,Ivan Petrov,Meals,Joe & The Juice,37.54,
+2026-07-09,Dev Patel,Meals,Pret A Manger,45.40,
+2026-07-10,Carla Diaz,Ground transport,Lyft,23.12,
+2026-07-10,Hana Ito,Meals,Chipotle,43.10,
+2026-07-10,Ana Ruiz,Meals,Le Pain Quotidien,26.83,
+2026-07-11,Carla Diaz,Ground transport,Lyft,31.02,
+2026-07-12,Dev Patel,Ground transport,Uber,56.05,
+2026-07-12,Ella Grant,Ground transport,MTA,82.10,
+2026-07-12,Dev Patel,Travel - Flights,JetBlue,391.34,"NYC to Atlanta, conference"
+2026-07-14,Kofi Mensah,Meals,Pret A Manger,28.80,
+2026-07-14,Kofi Mensah,Meals,Chipotle,14.44,
+2026-07-15,Gus Novak,Client entertainment,Balthazar,245.28,"Client breakfast, Halcyon, 3 people"
+2026-07-15,Ben Cho,Meals,Cafe Grumpy,30.88,
+2026-07-15,Carla Diaz,Training,LinkedIn Learning,299.17,Course
+2026-07-16,Kofi Mensah,Ground transport,Uber,48.15,
+2026-07-16,Ivan Petrov,Ground transport,Uber,94.47,
+2026-07-17,Ben Cho,Software,Loom,16.00,Monthly seat
+2026-07-17,Lucy Hart,Meals,Panera Bread,17.36,
+2026-07-17,Gus Novak,Meals,Balthazar,142.60,
+2026-07-17,Kofi Mensah,Ground transport,MTA,68.68,
+2026-07-18,Ella Grant,Meals,Joe & The Juice,45.62,
+2026-07-18,Dev Patel,Meals,Panera Bread,14.57,
+2026-07-18,Ben Cho,Office supplies,Staples,129.53,Cables
+2026-07-18,Ivan Petrov,Meals,Cafe Grumpy,23.12,
+2026-07-19,Ben Cho,Ground transport,Lyft,87.03,
+2026-07-19,Ana Ruiz,Travel - Flights,JetBlue,272.10,"NYC to Boston, offsite"
+2026-07-19,Gus Novak,Ground transport,Lyft,47.74,
+2026-07-19,Dev Patel,Office supplies,Staples,72.69,Cables
+2026-07-19,Kofi Mensah,Travel - Flights,American Airlines,382.69,"NYC to Boston, offsite"
+2026-07-20,Hana Ito,Office supplies,Muji,139.85,Desk lamp
+2026-07-20,Hana Ito,Office supplies,Muji,112.18,
+2026-07-20,Gus Novak,Training,General Assembly,272.56,Course
+2026-07-20,Ben Cho,Office supplies,Staples,60.94,
+2026-07-20,Dev Patel,Meals,Cafe Grumpy,22.27,
+2026-07-21,Lucy Hart,Meals,Sweetgreen,38.59,
+2026-07-21,Ella Grant,Travel - Hotel,Marriott,265.00,One night
+2026-07-21,Lucy Hart,Travel - Flights,American Airlines,520.53,
+2026-07-21,Ivan Petrov,Meals,Chipotle,14.96,
+2026-07-22,Carla Diaz,Office supplies,Muji,97.36,Printer toner
+2026-07-22,Ivan Petrov,Meals,Joe & The Juice,32.76,
+2026-07-23,Hana Ito,Ground transport,Uber,74.39,
+2026-07-23,Jade Wu,Client entertainment,Carmine's,145.76,"Lunch with prospect Corvel, 2 people"
+2026-07-24,Jade Wu,Ground transport,Amtrak,87.70,
+2026-07-25,Lucy Hart,Office supplies,Amazon,67.02,Whiteboard markers
+2026-07-25,Femi Ade,Ground transport,MTA,28.06,
+2026-07-25,Ella Grant,Ground transport,MTA,93.30,
+2026-07-27,Kofi Mensah,Meals,Dig,45.45,
+2026-07-27,Kofi Mensah,Ground transport,Uber,90.44,
+2026-07-27,Lucy Hart,Meals,Le Pain Quotidien,19.99,
+2026-07-28,Gus Novak,Meals,Cafe Grumpy,27.94,
+2026-07-29,Kofi Mensah,Training,LinkedIn Learning,413.56,Course
+2026-07-30,Dev Patel,Meals,Le Pain Quotidien,41.00,
+2026-07-30,Lucy Hart,Office supplies,Staples,90.58,Whiteboard markers
+2026-07-30,Ben Cho,Meals,The Dead Rabbit,58.00,Drinks after offsite
+2026-07-30,Ella Grant,Ground transport,Amtrak,33.34,
+2026-07-30,Jade Wu,Meals,Sweetgreen,31.94,
+2026-07-31,Carla Diaz,Meals,Joe & The Juice,45.13,
+2026-07-31,Carla Diaz,Travel - Hotel,Marriott,243.88,One night
+2026-07-31,Carla Diaz,Meals,Pret A Manger,45.10,
+2026-07-31,Femi Ade,Training,General Assembly,211.22,Course
+2026-08-01,Dev Patel,Travel - Hotel,Marriott,261.82,One night
+2026-08-02,Kofi Mensah,Software,Notion,48.00,Monthly seat
+2026-08-02,Hana Ito,Ground transport,Lyft,92.00,
+2026-08-02,Kofi Mensah,Office supplies,Amazon,91.48,Desk lamp
+2026-08-03,Gus Novak,Travel - Hotel,Courtyard,184.53,One night
+2026-08-03,Ivan Petrov,Meals,Panera Bread,9.13,
+2026-08-03,Ivan Petrov,Software,Canva,12.00,Monthly seat
+2026-08-04,Ivan Petrov,Ground transport,MTA,68.88,
+2026-08-04,Gus Novak,Travel - Hotel,Hilton,225.91,One night
+2026-08-04,Carla Diaz,Software,Loom,48.00,Monthly seat
+2026-08-04,Ella Grant,Ground transport,MTA,69.15,
+2026-08-05,Kofi Mensah,Meals,Joe & The Juice,29.05,
+2026-08-05,Femi Ade,Meals,Le Pain Quotidien,42.71,
+2026-08-05,Dev Patel,Meals,Joe & The Juice,9.98,
+2026-08-05,Hana Ito,Meals,Pret A Manger,25.45,
+2026-08-05,Femi Ade,Travel - Flights,United,812.30,"NYC to Los Angeles, sales conference"
+2026-08-05,Dev Patel,Training,LinkedIn Learning,46.04,Course
+2026-08-06,Kofi Mensah,Office supplies,Staples,126.45,Desk lamp
+2026-08-06,Hana Ito,Ground transport,MTA,55.78,
+2026-08-07,Femi Ade,Office supplies,Staples,49.47,Notebooks
+2026-08-07,Dev Patel,Meals,Panera Bread,15.04,
+2026-08-07,Lucy Hart,Software,Zoom,20.00,Monthly seat
+2026-08-07,Kofi Mensah,Meals,Cafe Grumpy,12.07,
+2026-08-07,Ben Cho,Meals,Sweetgreen,34.79,
+2026-08-08,Ivan Petrov,Client entertainment,Nobu,207.31,"Client lunch with Acme Corp, 3 people"
+2026-08-08,Ella Grant,Client entertainment,Balthazar,235.88,"Client lunch with Acme Corp, 3 people"
+2026-08-08,Jade Wu,Office supplies,Amazon,115.95,Whiteboard markers
+2026-08-08,Ana Ruiz,Office supplies,Staples,65.45,
+2026-08-08,Hana Ito,Training,Coursera,426.89,Course
+2026-08-08,Kofi Mensah,Travel - Hotel,Marriott,254.12,One night
+2026-08-08,Ana Ruiz,Ground transport,Lyft,39.40,
+2026-08-09,Ivan Petrov,Ground transport,Lyft,69.75,
+2026-08-09,Jade Wu,Ground transport,Uber,22.44,
+2026-08-09,Jade Wu,Travel - Hotel,Marriott,238.12,One night
+2026-08-09,Dev Patel,Meals,Joe & The Juice,45.23,
+2026-08-10,Ivan Petrov,Travel - Flights,JetBlue,276.14,"NYC to Atlanta, conference"
+2026-08-10,Ella Grant,Ground transport,Uber,47.57,
+2026-08-11,Femi Ade,Travel - Hotel,Hyatt Place,188.57,One night
+2026-08-12,Ben Cho,Office supplies,Staples,22.92,Cables
+2026-08-12,Kofi Mensah,Office supplies,Muji,59.26,Notebooks
+2026-08-12,Gus Novak,Ground transport,Uber,82.62,
+2026-08-12,Femi Ade,Ground transport,Amtrak,38.27,
+2026-08-13,Kofi Mensah,Travel - Hotel,Courtyard,163.92,One night
+2026-08-13,Ben Cho,Meals,Sweetgreen,24.70,
+2026-08-13,Jade Wu,Office supplies,Amazon,110.72,Whiteboard markers
+2026-08-13,Ivan Petrov,Office supplies,Amazon,109.54,Desk lamp
+2026-08-14,Jade Wu,Office supplies,Muji,27.17,Desk lamp
+2026-08-15,Ella Grant,Travel - Flights,United,642.00,"NYC to San Francisco, approved by Maria Lopez"
+2026-08-15,Jade Wu,Office supplies,Staples,37.79,Cables
+2026-08-15,Dev Patel,Software,Notion,48.00,Monthly seat
+2026-08-15,Ella Grant,Ground transport,Lyft,50.42,
+2026-08-16,Ben Cho,Software,Canva,48.00,Monthly seat
+2026-08-16,Kofi Mensah,Ground transport,Uber,45.72,
+2026-08-16,Carla Diaz,Meals,Panera Bread,33.79,
+2026-08-17,Hana Ito,Ground transport,MTA,65.76,
+2026-08-17,Ivan Petrov,Training,Coursera,441.80,Course
+2026-08-17,Kofi Mensah,Software,Figma,20.00,Monthly seat
+2026-08-17,Jade Wu,Meals,Pret A Manger,30.28,
+2026-08-17,Carla Diaz,Travel - Hotel,Courtyard,254.43,One night
+2026-08-17,Dev Patel,Training,LinkedIn Learning,34.07,Course
+2026-08-18,Ella Grant,Meals,Chipotle,42.79,
+2026-08-18,Gus Novak,Office supplies,Amazon,105.79,
+2026-08-18,Ella Grant,Meals,Chipotle,15.37,
+2026-08-18,Kofi Mensah,Software,Zoom,48.00,Monthly seat
+2026-08-18,Ben Cho,Meals,Dig,12.99,
+2026-08-19,Lucy Hart,Travel - Flights,Delta,236.73,"NYC to Boston, offsite"
+2026-08-19,Hana Ito,Office supplies,Amazon,119.27,Printer toner
+2026-08-19,Carla Diaz,Travel - Hotel,The Standard,389.00,One night
+2026-08-20,Carla Diaz,Meals,Dig,18.31,
+2026-08-21,Ivan Petrov,Ground transport,Amtrak,33.07,
+2026-08-21,Lucy Hart,Client entertainment,Balthazar,316.74,"Lunch with prospect Corvel, 2 people"
+2026-08-21,Ivan Petrov,Ground transport,MTA,18.09,
+2026-08-21,Hana Ito,Ground transport,Uber,79.52,
+2026-08-21,Ella Grant,Meals,Sweetgreen,40.40,
+2026-08-21,Femi Ade,Meals,Sweetgreen,34.74,
+2026-08-22,Hana Ito,Ground transport,Uber,29.00,
+2026-08-22,Jade Wu,Meals,Dig,39.42,
+2026-08-22,Ana Ruiz,Office supplies,Staples,82.62,Printer toner
+2026-08-22,Kofi Mensah,Meals,Dig,39.51,
+2026-08-23,Carla Diaz,Software,Zoom,16.00,Monthly seat
+2026-08-23,Hana Ito,Ground transport,MTA,9.10,
+2026-08-23,Ella Grant,Travel - Hotel,Courtyard,197.56,One night
+2026-08-23,Ivan Petrov,Travel - Hotel,Courtyard,275.22,One night
+2026-08-23,Kofi Mensah,Meals,Sweetgreen,33.16,
+2026-08-23,Gus Novak,Travel - Flights,United,469.63,"NYC to Chicago, client visit"
+2026-08-23,Kofi Mensah,Client entertainment,Balthazar,281.87,"Dinner with Brightline team, 4 people"
+2026-08-24,Carla Diaz,Travel - Hotel,Marriott,171.33,One night
+2026-08-24,Jade Wu,Meals,Le Pain Quotidien,38.13,
+2026-08-24,Dev Patel,Travel - Flights,Delta,545.99,"NYC to Chicago, client visit"
+2026-08-25,Carla Diaz,Ground transport,Amtrak,69.54,
+2026-08-25,Carla Diaz,Meals,Dig,13.35,
+2026-08-25,Femi Ade,Client entertainment,Balthazar,121.86,"Client breakfast, Halcyon, 3 people"
+2026-08-26,Ben Cho,Travel - Flights,American Airlines,436.97,"NYC to Atlanta, conference"
+2026-08-26,Ivan Petrov,Meals,Dig,20.11,
+2026-08-26,Jade Wu,Travel - Flights,American Airlines,453.71,"NYC to Atlanta, conference"
+2026-08-26,Ella Grant,Ground transport,Amtrak,47.19,
+2026-08-26,Femi Ade,Ground transport,MTA,48.84,
+2026-08-26,Ana Ruiz,Software,Figma,16.00,Monthly seat
+2026-08-27,Hana Ito,Meals,Via Carota,96.25,
+2026-08-28,Carla Diaz,Travel - Flights,United,556.16,"NYC to Chicago, client visit"
+2026-08-28,Ella Grant,Meals,Le Pain Quotidien,45.13,
+2026-08-28,Femi Ade,Meals,Chipotle,40.85,
+2026-08-28,Ben Cho,Ground transport,MTA,69.16,
+2026-08-29,Lucy Hart,Meals,Dig,25.52,
+2026-08-29,Ben Cho,Software,Zoom,12.00,Monthly seat
+2026-08-29,Lucy Hart,Ground transport,MTA,46.21,
+2026-08-29,Lucy Hart,Training,Coursera,293.22,Course
+2026-08-29,Jade Wu,Ground transport,Amtrak,29.22,
+2026-08-29,Carla Diaz,Travel - Hotel,Courtyard,257.76,One night
+2026-08-30,Ivan Petrov,Meals,Pret A Manger,14.01,
+2026-08-30,Gus Novak,Meals,Panera Bread,18.48,
+2026-08-30,Dev Patel,Meals,Cafe Grumpy,43.01,
+2026-08-31,Ella Grant,Ground transport,Lyft,26.83,
+2026-08-31,Hana Ito,Ground transport,MTA,44.15,
+2026-09-01,Ben Cho,Ground transport,Amtrak,63.23,
+2026-09-01,Ana Ruiz,Meals,Sweetgreen,32.36,
+2026-09-02,Gus Novak,Meals,Dig,17.29,
+2026-09-02,Lucy Hart,Office supplies,Equinox,245.00,"Gym membership, September"
+2026-09-02,Ella Grant,Software,Figma,48.00,Monthly seat
+2026-09-02,Femi Ade,Ground transport,Amtrak,37.27,
+2026-09-03,Jade Wu,Meals,Joe & The Juice,17.53,
+2026-09-03,Jade Wu,Meals,Le Pain Quotidien,41.83,
+2026-09-03,Ella Grant,Meals,Joe & The Juice,29.97,
+2026-09-04,Ben Cho,Meals,Pret A Manger,11.22,
+2026-09-05,Hana Ito,Meals,Dig,26.09,
+2026-09-05,Dev Patel,Ground transport,MTA,56.35,
+2026-09-05,Femi Ade,Ground transport,Amtrak,12.72,
+2026-09-06,Gus Novak,Office supplies,Amazon,63.71,Printer toner
+2026-09-07,Femi Ade,Meals,Cafe Grumpy,35.50,
+2026-09-07,Ella Grant,Meals,Joe & The Juice,35.59,
+2026-09-07,Carla Diaz,Training,Coursera,61.79,Course
+2026-09-07,Hana Ito,Ground transport,MTA,61.58,
+2026-09-07,Hana Ito,Meals,Chipotle,16.47,
+2026-09-07,Ben Cho,Meals,Sweetgreen,37.46,
+2026-09-08,Ana Ruiz,Meals,Joe & The Juice,10.97,
+2026-09-08,Hana Ito,Ground transport,Uber,65.22,
+2026-09-08,Ana Ruiz,Travel - Hotel,Marriott,223.49,One night
+2026-09-08,Femi Ade,Software,Notion,15.00,Monthly seat
+2026-09-08,Dev Patel,Ground transport,Lyft,44.99,
+2026-09-08,Ana Ruiz,Meals,Sweetgreen,31.59,
+2026-09-09,Femi Ade,Ground transport,MTA,45.02,
+2026-09-09,Lucy Hart,Meals,Pret A Manger,37.91,
+2026-09-09,Ivan Petrov,Office supplies,Muji,70.90,Whiteboard markers
+2026-09-09,Ella Grant,Meals,Sweetgreen,35.05,
+2026-09-09,Carla Diaz,Meals,Joe & The Juice,43.70,
+2026-09-10,Ivan Petrov,Client entertainment,Carmine's,212.40,"Client dinner with Acme Corp, 4 people, incl. 2 bottles of wine"
+2026-09-10,Kofi Mensah,Meals,Cafe Grumpy,36.17,
+2026-09-11,Ella Grant,Ground transport,Lyft,20.98,
+2026-09-11,Ben Cho,Meals,Sweetgreen,18.39,
+2026-09-11,Dev Patel,Travel - Hotel,Courtyard,250.38,One night
+2026-09-11,Ana Ruiz,Travel - Hotel,Marriott,267.49,One night
+2026-09-11,Lucy Hart,Meals,Joe & The Juice,17.23,
+2026-09-11,Dev Patel,Meals,Chipotle,24.75,
+2026-09-11,Ben Cho,Meals,Panera Bread,33.23,
+2026-09-12,Gus Novak,Travel - Flights,Delta,931.29,"NYC to San Francisco, approved by Maria Lopez"
+2026-09-13,Lucy Hart,Travel - Flights,United,772.42,"NYC to San Francisco, approved by Maria Lopez"
+2026-09-13,Hana Ito,Meals,Dig,11.23,
+2026-09-14,Ella Grant,Meals,Cafe Grumpy,17.60,
+2026-09-14,Jade Wu,Travel - Hotel,Marriott,282.44,One night
+2026-09-14,Ella Grant,Ground transport,Amtrak,45.89,
+2026-09-15,Ana Ruiz,Ground transport,Amtrak,46.09,
+2026-09-15,Hana Ito,Meals,Joe & The Juice,24.01,
+2026-09-15,Lucy Hart,Ground transport,MTA,32.33,
+2026-09-16,Ella Grant,Meals,Dig,42.05,
+2026-09-16,Gus Novak,Meals,Pret A Manger,19.34,
+2026-09-16,Ella Grant,Ground transport,Amtrak,71.90,
+2026-09-16,Kofi Mensah,Client entertainment,Via Carota,243.27,"Client breakfast, Halcyon, 3 people"
+2026-09-17,Jade Wu,Client entertainment,The Smith,319.97,"Dinner with Brightline team, 4 people"
+2026-09-17,Gus Novak,Training,Coursera,378.49,Course
+2026-09-17,Ben Cho,Travel - Flights,Delta,280.39,
+2026-09-18,Ivan Petrov,Software,Canva,12.00,Monthly seat
+2026-09-18,Ben Cho,Office supplies,Amazon,122.90,Notebooks
+2026-09-18,Dev Patel,Ground transport,Amtrak,60.75,
+2026-09-18,Kofi Mensah,Office supplies,Staples,87.67,Desk lamp
+2026-09-18,Ana Ruiz,Ground transport,Amtrak,34.57,
+2026-09-19,Jade Wu,Ground transport,Amtrak,18.56,
+2026-09-19,Dev Patel,Travel - Hotel,Marriott,239.93,One night
+2026-09-19,Lucy Hart,Office supplies,Muji,56.92,Whiteboard markers
+2026-09-19,Jade Wu,Ground transport,Lyft,88.38,
+2026-09-19,Kofi Mensah,Software,Notion,12.00,Monthly seat
+2026-09-20,Lucy Hart,Office supplies,Staples,64.15,Notebooks
+2026-09-20,Ella Grant,Meals,Dig,39.07,
+2026-09-20,Ella Grant,Meals,Dig,16.94,
+2026-09-20,Ella Grant,Travel - Flights,American Airlines,364.53,"NYC to Boston, offsite"
+2026-09-21,Lucy Hart,Ground transport,Lyft,68.08,
+2026-09-21,Jade Wu,Travel - Flights,Delta,688.90,NYC to Denver
+2026-09-21,Ben Cho,Meals,Sweetgreen,35.26,
+2026-09-22,Ivan Petrov,Meals,Le Pain Quotidien,32.86,
+2026-09-23,Gus Novak,Meals,Chipotle,12.68,
+2026-09-23,Ben Cho,Client entertainment,Nobu,256.69,"Dinner with Brightline team, 4 people"
+2026-09-23,Femi Ade,Travel - Hotel,Hyatt Place,231.92,One night
+2026-09-24,Ben Cho,Meals,Chipotle,35.60,
+2026-09-24,Kofi Mensah,Meals,Le Pain Quotidien,24.56,
+2026-09-24,Lucy Hart,Training,General Assembly,215.07,Course
+2026-09-24,Ella Grant,Meals,Dig,22.86,
+2026-09-24,Femi Ade,Client entertainment,Via Carota,222.91,"Client lunch with Acme Corp, 3 people"
+2026-09-25,Dev Patel,Software,Zoom,12.00,Monthly seat
+2026-09-25,Jade Wu,Ground transport,Uber,15.95,
+2026-09-25,Ella Grant,Ground transport,Uber,94.96,
+2026-09-25,Lucy Hart,Software,Notion,15.00,Monthly seat
+2026-09-25,Dev Patel,Client entertainment,Balthazar,254.15,"Partner dinner, Nordway, 5 people"
+2026-09-26,Ana Ruiz,Ground transport,Uber,58.20,
+2026-09-26,Gus Novak,Meals,Pret A Manger,33.47,
+2026-09-26,Lucy Hart,Client entertainment,Carmine's,271.18,"Client breakfast, Halcyon, 3 people"
+2026-09-27,Dev Patel,Meals,Chipotle,45.23,
+2026-09-27,Ella Grant,Office supplies,Amazon,91.62,Desk lamp
+2026-09-27,Jade Wu,Ground transport,Uber,43.54,
+2026-09-27,Carla Diaz,Ground transport,Uber,72.63,
+2026-09-27,Dev Patel,Ground transport,MTA,27.28,
+2026-09-28,Ben Cho,Meals,Chipotle,19.41,
+2026-09-29,Ben Cho,Meals,Dig,31.52,
+2026-09-29,Kofi Mensah,Meals,Chipotle,9.28,
+2026-09-29,Gus Novak,Client entertainment,Nobu,168.92,"Client lunch with Acme Corp, 3 people"
+2026-09-30,Ella Grant,Ground transport,Lyft,51.36,
+2026-09-30,Kofi Mensah,Meals,Sweetgreen,30.89,
+2026-09-30,Dev Patel,Travel - Hotel,Courtyard,213.55,One night
+2026-09-30,Lucy Hart,Travel - Flights,American Airlines,349.92,"NYC to Boston, offsite"

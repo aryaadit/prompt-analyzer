@@ -1,0 +1,1 @@
+Using mandate.md, assess each company in companies/ as an activist target: the case, what to push management to do, and what could go wrong. Then recommend the best target and why, in a short paragraph. Save as activism-memo.md.

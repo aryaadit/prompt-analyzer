@@ -1,0 +1,1 @@
+Summarize the US M&A news in news/: biggest deals, most active sectors, private equity versus strategic buyers, and deals that fell through or were blocked. Include a table of key deals with buyer, target, value, sector, and status. Save as mna-summary.md.

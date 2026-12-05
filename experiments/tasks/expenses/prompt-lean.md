@@ -1,0 +1,1 @@
+From expenses.csv and policy.md, write expense-summary.md with tables: total spend by category and by month, the top five people by spend, and every transaction that breaks the policy with the reason.

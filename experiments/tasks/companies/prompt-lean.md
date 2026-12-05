@@ -1,0 +1,1 @@
+Compare the three social ventures in companies/ in a table on mission, impact track record, business model, team, and risks. Then recommend, in a short paragraph, which fits thesis.md best and why. Use only these files, no web search. Save as comparison.md.

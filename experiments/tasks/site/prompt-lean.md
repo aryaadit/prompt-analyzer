@@ -1,0 +1,1 @@
+Build a one-page site as index.html from bio.md and projects/: an intro, a short card per project, and contact at the bottom. Phone-friendly, one file, no external libraries or fonts. Use photo-placeholder.svg as the headshot. Invent nothing that is not in the notes.
