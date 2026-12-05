@@ -1,0 +1,17 @@
+{
+  "name": "expenses-original-1-anna",
+  "task": "expenses",
+  "version": "original",
+  "run": 1,
+  "who": "Anna",
+  "started": "2026-12-05T16:16:33.948-05:00",
+  "finished": "2026-12-05T16:22:25.374-05:00",
+  "practice": false,
+  "prompt": "I need to summarize our team's expenses for last quarter. All the transactions are in expenses.csv and our expense policy is in policy.md. Can you give me the total spend by category and by month, the top five people by spend, and a list of every transaction that breaks the policy with the reason why? Please double-check the numbers add up to the overall total. Write it all up in expense-summary.md with tables so my manager can read it quickly.",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "session_id": "22221250-6c42-451f-9676-7d00465d18e3",
+  "total_usd": 0.25340280000000004,
+  "check_this": false,
+  "check_reasons": []
+}

@@ -1,0 +1,17 @@
+{
+  "name": "sample-lean-1-anna",
+  "task": "sample",
+  "version": "lean",
+  "run": 1,
+  "who": "Anna",
+  "started": "2026-11-12T12:09:57.208-05:00",
+  "finished": "2026-11-12T12:13:13.852-05:00",
+  "practice": true,
+  "prompt": "Read garden-log.txt and garden-plan.txt. Write a one-paragraph summary of both to summary.md.",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "session_id": "f1594576-2f0c-427b-a00a-8cc7fa71bc69",
+  "total_usd": 0.094431,
+  "check_this": false,
+  "check_reasons": []
+}
