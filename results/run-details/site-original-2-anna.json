@@ -1,0 +1,17 @@
+{
+  "name": "site-original-2-anna",
+  "task": "site",
+  "version": "original",
+  "run": 2,
+  "who": "Anna",
+  "started": "2026-12-06T19:41:32.032-05:00",
+  "finished": "2026-12-06T19:44:14.374-05:00",
+  "practice": false,
+  "prompt": "I want a simple personal website I can share with recruiters. Everything about me is in this folder: bio.md has my background and the projects folder has notes on four things I've worked on. Please build a single-page site as index.html with an intro section, a projects section with a short card for each project, and a contact section at the bottom. Make it look clean and modern, work well on a phone, and keep everything in one file with no external libraries or fonts. Use photo-placeholder.svg for my headshot. Don't make anything up that isn't in my notes.",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "session_id": "0e608362-0c95-4ca2-b68e-1cb58a224910",
+  "total_usd": 0.2068353,
+  "check_this": false,
+  "check_reasons": []
+}

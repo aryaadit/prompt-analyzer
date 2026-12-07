@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daniel Osei · MBA candidate building products for small businesses</title>
+<meta name="description" content="Daniel Osei is a second-year MBA student at Hudson School of Business, looking for product roles at companies that serve small and medium businesses, starting summer 2027.">
+<style>
+  :root {
+    --bg: #fafaf7;
+    --surface: #ffffff;
+    --text: #1d2327;
+    --muted: #565e64;
+    --line: #e4e4de;
+    --accent: #b4491f;
+    --accent-dark: #8f3715;
+    --accent-soft: #fbece4;
+    --radius: 16px;
+    --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
+  body {
+    margin: 0;
+    font-family: var(--font);
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    color: var(--text);
+    background: var(--bg);
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--accent-dark); }
+  a:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+
+  .wrap { width: min(100% - 2.5rem, 960px); margin-inline: auto; }
+
+  /* Header */
+  header.top {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(250, 250, 247, 0.92);
+    -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+  }
+  header.top .wrap { display: flex; justify-content: space-between; align-items: center; min-height: 3.5rem; gap: 1rem; }
+  .brand { font-weight: 700; color: var(--text); text-decoration: none; letter-spacing: -0.01em; }
+  nav { display: flex; gap: 1.25rem; }
+  nav a { color: var(--muted); text-decoration: none; font-size: 0.95rem; font-weight: 500; padding: 0.5rem 0; }
+  nav a:hover { color: var(--accent-dark); }
+
+  section { padding: clamp(3rem, 8vw, 5.5rem) 0; }
+  h1, h2, h3 { line-height: 1.2; letter-spacing: -0.02em; margin: 0; }
+  h2 { font-size: clamp(1.6rem, 4vw, 2rem); margin-bottom: 0.5rem; }
+  .section-intro { color: var(--muted); margin: 0 0 2rem; max-width: 40rem; }
+
+  /* Intro */
+  .hero { padding-top: clamp(2.5rem, 7vw, 4.5rem); }
+  .hero-grid { display: grid; grid-template-columns: 1fr; gap: 2rem; align-items: center; justify-items: start; }
+  .headshot {
+    width: 140px; height: 140px; border-radius: 50%;
+    object-fit: cover; display: block;
+    border: 4px solid var(--surface);
+    box-shadow: 0 0 0 1px var(--line), 0 8px 24px rgba(29, 35, 39, 0.08);
+    background: #c8c8c8;
+  }
+  .eyebrow {
+    display: inline-block; font-size: 0.85rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase;
+    color: var(--accent-dark); background: var(--accent-soft); padding: 0.3rem 0.75rem; border-radius: 999px; margin-bottom: 1rem;
+  }
+  h1 { font-size: clamp(2.2rem, 7vw, 3.5rem); margin-bottom: 0.5rem; }
+  .headline { font-size: clamp(1.15rem, 3vw, 1.4rem); color: var(--muted); margin: 0 0 1.5rem; line-height: 1.4; }
+  .hero p { max-width: 38rem; margin: 0 0 1rem; }
+  .facts { list-style: none; padding: 0; margin: 1.5rem 0 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .facts li { font-size: 0.9rem; padding: 0.35rem 0.8rem; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--muted); }
+  .cta { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.75rem; }
+  .btn {
+    display: inline-block; padding: 0.75rem 1.4rem; border-radius: 999px; font-weight: 600; text-decoration: none;
+    border: 2px solid var(--accent); transition: background 0.15s, color 0.15s;
+  }
+  .btn.primary { background: var(--accent); color: #fff; }
+  .btn.primary:hover { background: var(--accent-dark); border-color: var(--accent-dark); }
+  .btn.secondary { color: var(--accent-dark); background: transparent; }
+  .btn.secondary:hover { background: var(--accent-soft); }
+
+  /* Projects */
+  #projects { background: var(--surface); border-block: 1px solid var(--line); }
+  .cards { display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
+  .card {
+    background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 1.5rem; display: flex; flex-direction: column; gap: 0.75rem;
+  }
+  .card .meta { font-size: 0.85rem; font-weight: 600; color: var(--accent-dark); letter-spacing: 0.02em; }
+  .card h3 { font-size: 1.25rem; }
+  .card p { margin: 0; color: var(--text); font-size: 1rem; }
+  .result {
+    margin-top: auto; padding: 0.75rem 1rem; border-radius: 10px; background: var(--accent-soft);
+    font-size: 0.95rem; color: #5a2410;
+  }
+  .result strong { font-weight: 700; }
+  .tools { font-size: 0.875rem; color: var(--muted); }
+
+  /* Contact */
+  .contact-card {
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: clamp(1.5rem, 5vw, 2.5rem);
+  }
+  .contact-list { list-style: none; margin: 1.5rem 0 0; padding: 0; display: grid; gap: 1rem; }
+  .contact-list .label { display: block; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); }
+  .contact-list a, .contact-list span.value { font-size: 1.1rem; font-weight: 500; overflow-wrap: anywhere; }
+
+  footer { padding: 2rem 0 3rem; color: var(--muted); font-size: 0.9rem; }
+
+  @media (min-width: 720px) {
+    .hero-grid { grid-template-columns: auto 1fr; gap: 3rem; align-items: start; }
+    .headshot { width: 200px; height: 200px; }
+    .cards { grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+    .card { padding: 1.75rem; }
+    .contact-list { grid-template-columns: repeat(3, 1fr); }
+  }
+
+  @media (max-width: 380px) {
+    nav { gap: 0.9rem; }
+    .brand { font-size: 0.95rem; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .btn { transition: none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Daniel Osei</a>
+    <nav aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Intro -->
+  <section class="hero" aria-labelledby="intro-title">
+    <div class="wrap hero-grid">
+      <img class="headshot" src="photo-placeholder.svg" width="200" height="200" alt="Headshot of Daniel Osei">
+      <div>
+        <span class="eyebrow">Open to product roles · starting summer 2027</span>
+        <h1 id="intro-title">Daniel Osei</h1>
+        <p class="headline">MBA candidate building products for small businesses</p>
+        <p>I'm a second-year MBA student at Hudson School of Business, graduating May 2027. Before business school I spent five years at Tallow, a point-of-sale software company for independent restaurants, first in customer success and then as a product operations lead.</p>
+        <p>I grew up working weekends in my aunt's bakery in Columbus, Ohio, which is where I learned that small business owners have no time for software that wastes theirs. I'm looking for product roles at companies that serve small and medium businesses.</p>
+        <ul class="facts" aria-label="Quick facts">
+          <li>Co-lead, Small Business Tech Club</li>
+          <li>Teaching assistant, Operations Management</li>
+          <li>Product intern, Kettle (summer 2026)</li>
+        </ul>
+        <div class="cta">
+          <a class="btn primary" href="#projects">See my work</a>
+          <a class="btn secondary" href="#contact">Get in touch</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" aria-labelledby="projects-title">
+    <div class="wrap">
+      <h2 id="projects-title">Projects</h2>
+      <p class="section-intro">Four things I've worked on, from a product internship to my aunt's bakery.</p>
+
+      <div class="cards">
+
+        <article class="card">
+          <div class="meta">Product internship · Kettle · Summer 2026</div>
+          <h3>Getting new customers to their first payroll faster</h3>
+          <p>Kettle does payroll for teams of 2 to 50 people. I owned a project to shorten the time to a new customer's first payroll. After interviewing 18 owners and bookkeepers, I found most drop-off happened at bank account verification, where people waited 2 to 3 days for micro-deposits.</p>
+          <p>I proposed instant verification through a bank data partner for the 70% of customers whose banks supported it, plus a clearer waiting screen with reminders for everyone else. I wrote the spec, worked with 3 engineers, and we shipped in week 8.</p>
+          <div class="result"><strong>Result:</strong> median time to first payroll fell from 6 days to 2 days for new customers in the first month after launch.</div>
+          <div class="tools">Tools: Figma, Amplitude, SQL, Loom</div>
+        </article>
+
+        <article class="card">
+          <div class="meta">Tallow · 2023</div>
+          <h3>Menu sync launch</h3>
+          <p>Menu sync pushes a restaurant's menu from the point of sale to delivery apps automatically, so owners stop updating prices in four places. I led product operations for it: I ran the beta with 40 restaurants, wrote the support playbook, trained 25 support agents, and built a dashboard tracking sync errors by delivery partner.</p>
+          <p>In the beta we found that one partner's API rejected items with emoji in the name, which accounted for 30% of all errors. We fixed it before launch.</p>
+          <div class="result"><strong>Result:</strong> rolled out to 3,200 restaurants in six months, and menu-related support tickets dropped 45%.</div>
+        </article>
+
+        <article class="card">
+          <div class="meta">Small Business Tech Club · 2025 to now</div>
+          <h3>Software office hours for local businesses</h3>
+          <p>I co-founded a monthly office hours where MBA students help local small business owners pick and set up software like bookkeeping, scheduling, and point of sale. Students sign up in pairs, and owners book a 45 minute slot. We keep a shared guide of the tools we recommend and why. It's now 30 pages and updated every semester.</p>
+          <p>What I learned: most owners don't need more features. They need someone to switch off the ones they don't use.</p>
+          <div class="result"><strong>So far:</strong> 9 sessions, 61 businesses helped, and 48 student volunteers.</div>
+        </article>
+
+        <article class="card">
+          <div class="meta">Side project · 2024</div>
+          <h3>A pricing sheet for my aunt's bakery</h3>
+          <p>My aunt priced everything by feel. I built her a Google Sheet that works out the cost of each recipe from ingredient prices and labour time, and flags items selling below a 60% margin target.</p>
+          <p>It showed that her best-selling cinnamon rolls were priced at a loss once butter prices went up. She raised the price by 75 cents and nobody complained. I also shared a cleaned-up template with 12 other small bakery owners through a local business group.</p>
+          <div class="result"><strong>Result:</strong> the sheet now covers 34 recipes, and she updates ingredient prices once a month.</div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="contact-card">
+        <h2 id="contact-title">Let's talk</h2>
+        <p class="section-intro" style="margin-bottom:0">I'm looking for product roles at companies that serve small and medium businesses, starting summer 2027. The best way to reach me is by email.</p>
+        <ul class="contact-list">
+          <li>
+            <span class="label">Email</span>
+            <a href="mailto:daniel.osei@example.com">daniel.osei@example.com</a>
+          </li>
+          <li>
+            <span class="label">LinkedIn</span>
+            <a href="https://linkedin.com/in/example-daniel-osei" rel="noopener">linkedin.com/in/example-daniel-osei</a>
+          </li>
+          <li>
+            <span class="label">Resume</span>
+            <span class="value">Available on request</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Outside work: I bake sourdough most weekends, play pickup basketball, and I'm slowly learning to fix old bikes.</p>
+  </div>
+</footer>
+
+</body>
+</html>
