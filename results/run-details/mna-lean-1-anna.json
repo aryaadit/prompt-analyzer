@@ -1,0 +1,17 @@
+{
+  "name": "mna-lean-1-anna",
+  "task": "mna",
+  "version": "lean",
+  "run": 1,
+  "who": "Anna",
+  "started": "2026-12-06T19:27:49.931-05:00",
+  "finished": "2026-12-06T19:30:44.900-05:00",
+  "practice": false,
+  "prompt": "Summarize the US M&A news in news/: biggest deals, most active sectors, private equity versus strategic buyers, and deals that fell through or were blocked. Include a table of key deals with buyer, target, value, sector, and status. Save as mna-summary.md.",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "session_id": "b0a01f7c-9651-4705-8650-655336ecc859",
+  "total_usd": 0.184937,
+  "check_this": false,
+  "check_reasons": []
+}
