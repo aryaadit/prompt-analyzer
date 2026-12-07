@@ -19,11 +19,30 @@ schedule, roles, and what is built.
 
 ## Status
 
-Week 1. Built and tested: the exact layer (parser, price table, plain-text summary) and the receipt
-page with its diagnosis, redesigned to the standard in [`docs/DESIGN.md`](docs/DESIGN.md) (three layers, Apache ECharts charts, one colour per meaning). Open [`docs/demo-receipt.html`](docs/demo-receipt.html) to see one (made-up data, safe for slides).
-[`docs/METHOD.md`](docs/METHOD.md) explains every number on it. Also built: the teammate kit (`src/kit.py`): a setup check, a run starter and finisher,
-eight plain-English skills under `.claude/skills/`, and one practice task, so Anna and Reid can run the experiment by typing sentences in the
-Claude Code panel. Runs happen outside the repo, in `prompt-analyzer-scratch` in the home folder; their results (numbers, receipts, and what the agent made) are copied into `results/`, which is committed and shared with `share`. Next: the experiment board, the lean prompt writer.
+Finished, December 7, 2026. Built and tested: the receipt and its diagnosis (327 tests) and the teammate kit. The
+rematch ran by hand with the kit: five tasks, an original and a lean prompt each, three runs per version, 30 runs in
+all. Every run's numbers, receipt and output are in `results/`. Open [`docs/demo-receipt.html`](docs/demo-receipt.html)
+to see a receipt built from made-up data. [`docs/METHOD.md`](docs/METHOD.md) explains every number on it.
+
+## Results
+
+Cost is the average of three runs per version on Claude Sonnet 5.5 at High effort, in API-equivalent dollars. The
+answer key (in each `experiments/tasks/<task>/task.md`) was checked on all six runs per task. Ten classmates then voted
+blind on one original and one lean output per task.
+
+| Task | Original | Lean | Saved | Answer key, both versions | Classmates who picked lean |
+| --- | --- | --- | --- | --- | --- |
+| Personal site | $0.205 | $0.154 | 25% | 5 of 5 checks | 2 of 10 |
+| Expenses | $0.251 | $0.212 | 16% | 8 of 8 breaks | 3 of 10 |
+| Activist target | $0.191 | $0.174 | 9% | Right pick | 3 of 10 |
+| Social ventures | $0.152 | $0.142 | 7% | Right pick | 2 of 10 |
+| M&A news | $0.191 | $0.181 | 5% | 4 of 4 traps | 3 of 10 |
+| All five | $0.198 | $0.173 | 13% | No misses | 13 of 50 |
+
+Lean prompts cost 13% less and got every answer-key item right, but classmates picked the original output 37 times
+out of 50. The saving came from the agent writing less: it read the same amount. About half of every run was fixed
+cost, Claude Code's starting context of about 40,000 tokens, which no prompt can shrink. The lean prompts follow one
+rule, [`experiments/LEAN-RULE.md`](experiments/LEAN-RULE.md).
 
 ## Run it
 
@@ -74,9 +93,9 @@ receipt shows the transcript total only and says so.
 | `docs/demo-receipt.html` | A receipt built from made-up data. Open it in a browser. Safe to share |
 | `docs/AI-USAGE.md` | Running note of how we used AI (course policy) |
 | `prompts/` | The prompts we give the coding agent, in order |
-| `src/` | Parser, price table, the estimated layer, the receipt page and its shared parts `page.py`, summary, audit, the teammate kit `kit.py` (rematch runner later) |
+| `src/` | Parser, price table, the estimated layer, the receipt page and its shared parts `page.py`, summary, audit, the teammate kit `kit.py` (the rematch is run by hand with the kit) |
 | `tests/` | Unit tests, with synthetic fixtures under `tests/fixtures/` |
-| `skill/` | The packaged skill (later) |
+| `skill/` | Empty. The plain-English skills live in `.claude/skills/` |
 | `experiments/tasks/<task>/` | One task: `task.md`, `start/` (made-up starting files), `prompt-original.md`, `prompt-lean.md`. `sample` is a practice task |
 | `.claude/` | Project skills (one per plain-English action) and `settings.json`, which allows only the kit commands and the four git commands that `share` uses |
 | `results/` | Committed. Experiment runs on made-up inputs: `<who>.csv`, `receipts/`, `outputs/<run>/`, `run-details/`. Never session logs |
