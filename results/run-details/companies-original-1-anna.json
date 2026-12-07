@@ -1,0 +1,17 @@
+{
+  "name": "companies-original-1-anna",
+  "task": "companies",
+  "version": "original",
+  "run": 1,
+  "who": "Anna",
+  "started": "2026-12-06T19:53:02.312-05:00",
+  "finished": "2026-12-06T19:54:28.021-05:00",
+  "practice": false,
+  "prompt": "I'm helping an impact fund decide which of three social ventures to take a meeting with. The profiles are in the companies folder and the fund's investment thesis is in thesis.md. Please compare the three side by side on mission, impact track record, business model, team, and risks, in a table, then recommend which one fits the thesis best and explain why in a short paragraph. Only use what's in these files, don't search the web. Save it as comparison.md.",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "session_id": "cc8cec62-b850-4bea-8c41-15ffdc59bf0c",
+  "total_usd": 0.1520869,
+  "check_this": false,
+  "check_reasons": []
+}
