@@ -1,0 +1,17 @@
+{
+  "name": "activism-original-1-anna",
+  "task": "activism",
+  "version": "original",
+  "run": 1,
+  "who": "Anna",
+  "started": "2026-12-06T20:04:47.242-05:00",
+  "finished": "2026-12-06T20:06:40.665-05:00",
+  "practice": false,
+  "prompt": "Help me decide what firm I could take a shareholder activism stake in. I run a small activist fund and our criteria are in mandate.md, and the four candidate companies are in the companies folder. For each one, can you tell me what the activist case would be, what we'd push management to do, and what could go wrong? Then recommend the best target and explain why in a short paragraph. Save it as activism-memo.md.",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "session_id": "d8ad32d1-701f-49e7-96c4-6046850e8971",
+  "total_usd": 0.1851517,
+  "check_this": false,
+  "check_reasons": []
+}
