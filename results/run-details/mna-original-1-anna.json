@@ -1,0 +1,17 @@
+{
+  "name": "mna-original-1-anna",
+  "task": "mna",
+  "version": "original",
+  "run": 1,
+  "who": "Anna",
+  "started": "2026-12-06T19:20:13.359-05:00",
+  "finished": "2026-12-06T19:21:54.476-05:00",
+  "practice": false,
+  "prompt": "Can you summarize all the news on M&A activity in the US? The articles are in the news folder. I want to know what the biggest deals are, which sectors are the most active, what's going on with private equity versus strategic buyers, and anything that fell through or got blocked by regulators. Please put the key deals in a table with the buyer, target, value, sector, and status. Save it as mna-summary.md.",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "session_id": "26c5c5bb-8647-4166-9eca-bb6afd1e55d1",
+  "total_usd": 0.1889836,
+  "check_this": false,
+  "check_reasons": []
+}
