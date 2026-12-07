@@ -1,0 +1,17 @@
+{
+  "name": "site-lean-1-anna",
+  "task": "site",
+  "version": "lean",
+  "run": 1,
+  "who": "Anna",
+  "started": "2026-12-06T19:47:21.905-05:00",
+  "finished": "2026-12-06T19:48:41.137-05:00",
+  "practice": false,
+  "prompt": "Build a one-page site as index.html from bio.md and projects/: an intro, a short card per project, and contact at the bottom. Phone-friendly, one file, no external libraries or fonts. Use photo-placeholder.svg as the headshot. Invent nothing that is not in the notes.",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "session_id": "3f4f65ca-5f10-4ba4-9753-0f0f7e10fd8f",
+  "total_usd": 0.1518399,
+  "check_this": false,
+  "check_reasons": []
+}
