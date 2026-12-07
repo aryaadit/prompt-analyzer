@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daniel Osei · MBA candidate building products for small businesses</title>
+<meta name="description" content="Daniel Osei is a second-year MBA student at Hudson School of Business, looking for product roles at companies that serve small and medium businesses, starting summer 2027.">
+<style>
+  :root {
+    --bg: #fafaf7;
+    --surface: #ffffff;
+    --text: #1d2420;
+    --muted: #5b655f;
+    --line: #e4e6e0;
+    --accent: #1f6f5b;
+    --accent-soft: #e3f1ec;
+    --radius: 14px;
+    --max: 960px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121614;
+      --surface: #1a201d;
+      --text: #eef1ee;
+      --muted: #a2ada6;
+      --line: #2a332e;
+      --accent: #6cc6aa;
+      --accent-soft: #1d2f29;
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.6;
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--accent); }
+  a:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 20px; }
+  section { padding: 56px 0; }
+  h1, h2, h3 { line-height: 1.2; margin: 0; letter-spacing: -0.01em; }
+  h2 { font-size: 1.6rem; margin-bottom: 8px; }
+  .section-lead { color: var(--muted); margin: 0 0 28px; }
+
+  /* Nav */
+  header.nav {
+    position: sticky; top: 0; z-index: 10;
+    background: color-mix(in srgb, var(--bg) 88%, transparent);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 56px; }
+  .nav .brand { font-weight: 700; color: var(--text); text-decoration: none; }
+  .nav ul { display: flex; gap: 20px; list-style: none; margin: 0; padding: 0; }
+  .nav ul a { color: var(--muted); text-decoration: none; font-size: 0.95rem; }
+  .nav ul a:hover { color: var(--accent); }
+
+  /* Intro */
+  .intro { padding-top: 48px; }
+  .intro .grid { display: grid; grid-template-columns: 1fr; gap: 28px; align-items: center; }
+  .headshot {
+    width: 160px; height: 160px; border-radius: 50%;
+    object-fit: cover; display: block;
+    border: 4px solid var(--surface);
+    box-shadow: 0 0 0 1px var(--line);
+  }
+  .eyebrow {
+    display: inline-block; font-size: 0.85rem; font-weight: 600;
+    color: var(--accent); background: var(--accent-soft);
+    padding: 4px 12px; border-radius: 999px; margin-bottom: 14px;
+  }
+  h1 { font-size: clamp(2rem, 7vw, 3.1rem); margin-bottom: 10px; }
+  .headline { font-size: clamp(1.1rem, 3.4vw, 1.35rem); color: var(--muted); margin: 0 0 18px; }
+  .intro p { margin: 0 0 14px; max-width: 62ch; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+  .btn {
+    display: inline-block; padding: 12px 20px; border-radius: 10px;
+    font-weight: 600; text-decoration: none; border: 1px solid var(--accent);
+  }
+  .btn.primary { background: var(--accent); color: #fff; }
+  @media (prefers-color-scheme: dark) { .btn.primary { color: #0c1411; } }
+  .btn.ghost { color: var(--accent); background: transparent; }
+  .btn:hover { filter: brightness(1.06); }
+
+  .facts {
+    list-style: none; padding: 0; margin: 28px 0 0;
+    display: grid; grid-template-columns: 1fr; gap: 12px;
+  }
+  .facts li {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: var(--radius); padding: 14px 16px;
+  }
+  .facts .label { display: block; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+  .facts .value { font-weight: 600; }
+
+  /* Projects */
+  .cards { display: grid; grid-template-columns: 1fr; gap: 18px; }
+  .card {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: var(--radius); padding: 22px;
+    display: flex; flex-direction: column; gap: 12px;
+  }
+  .card .meta { font-size: 0.82rem; font-weight: 600; color: var(--accent); text-transform: uppercase; letter-spacing: 0.05em; }
+  .card h3 { font-size: 1.2rem; }
+  .card p { margin: 0; color: var(--muted); }
+  .card .result { color: var(--text); }
+  .card .result strong { color: var(--accent); }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding: 0; list-style: none; }
+  .tags li {
+    font-size: 0.8rem; padding: 3px 10px; border-radius: 999px;
+    background: var(--accent-soft); color: var(--accent); font-weight: 600;
+  }
+
+  /* Contact */
+  .contact { border-top: 1px solid var(--line); }
+  .contact-card {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: var(--radius); padding: 24px;
+  }
+  .contact dl { margin: 0; display: grid; grid-template-columns: 1fr; gap: 14px; }
+  .contact dt { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+  .contact dd { margin: 2px 0 0; font-weight: 600; overflow-wrap: anywhere; }
+
+  footer { padding: 28px 0 40px; color: var(--muted); font-size: 0.88rem; text-align: center; }
+
+  /* Wider screens */
+  @media (min-width: 640px) {
+    section { padding: 72px 0; }
+    .facts { grid-template-columns: repeat(3, 1fr); }
+    .cards { grid-template-columns: repeat(2, 1fr); }
+    .contact dl { grid-template-columns: repeat(3, 1fr); }
+  }
+  @media (min-width: 760px) {
+    .intro .grid { grid-template-columns: 1fr 200px; }
+    .headshot { width: 200px; height: 200px; order: 2; }
+  }
+  @media (max-width: 420px) {
+    .nav ul { gap: 14px; }
+    .btn { flex: 1 1 100%; text-align: center; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">Daniel Osei</a>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Intro -->
+  <section class="intro" aria-labelledby="name">
+    <div class="wrap">
+      <div class="grid">
+        <div>
+          <span class="eyebrow">Open to product roles · starting summer 2027</span>
+          <h1 id="name">Daniel Osei</h1>
+          <p class="headline">MBA candidate building products for small businesses.</p>
+          <p>I'm a second-year MBA student at Hudson School of Business, graduating May 2027. Before business school I spent five years at Tallow, a point-of-sale software company for independent restaurants, first in customer success and then as a product operations lead.</p>
+          <p>I grew up working weekends in my aunt's bakery in Columbus, Ohio, which is where I learned that small business owners have no time for software that wastes theirs. I'm looking for product roles at companies that serve small and medium businesses.</p>
+          <div class="actions">
+            <a class="btn primary" href="#projects">See my work</a>
+            <a class="btn ghost" href="#contact">Get in touch</a>
+          </div>
+        </div>
+        <img class="headshot" src="photo-placeholder.svg" width="200" height="200" alt="Headshot of Daniel Osei">
+      </div>
+
+      <ul class="facts">
+        <li><span class="label">Studying</span><span class="value">MBA, Hudson School of Business (May 2027)</span></li>
+        <li><span class="label">Most recently</span><span class="value">Product intern at Kettle, summer 2026</span></li>
+        <li><span class="label">On campus</span><span class="value">Co-lead, Small Business Tech Club · TA, Operations Management</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" aria-labelledby="projects-title">
+    <div class="wrap">
+      <h2 id="projects-title">Projects</h2>
+      <p class="section-lead">Four things I've worked on, from a payroll startup to my aunt's bakery.</p>
+
+      <div class="cards">
+
+        <article class="card">
+          <span class="meta">Kettle · Product internship · Summer 2026</span>
+          <h3>Getting new customers to their first payroll faster</h3>
+          <p>Kettle does payroll for teams of 2 to 50 people. I owned a project to cut the time it takes a new customer to run their first payroll. After interviewing 18 owners and bookkeepers, I found most drop-off happened at bank account verification, where people waited 2 to 3 days for micro-deposits.</p>
+          <p>I proposed instant verification through a bank data partner for the 70% of customers whose banks supported it, plus a clearer waiting screen with reminders for everyone else. I wrote the spec, worked with 3 engineers, and we shipped in week 8.</p>
+          <p class="result"><strong>Result:</strong> median time to first payroll fell from 6 days to 2 days in the first month after launch.</p>
+          <ul class="tags"><li>Figma</li><li>Amplitude</li><li>SQL</li><li>Loom</li></ul>
+        </article>
+
+        <article class="card">
+          <span class="meta">Tallow · Product operations · 2023</span>
+          <h3>Menu sync launch</h3>
+          <p>Menu sync pushed a restaurant's menu from Tallow's point of sale to delivery apps automatically, so owners stopped updating prices in four places. I led product operations for it: ran the beta with 40 restaurants, wrote the support playbook, trained 25 support agents, and built the dashboard that tracked sync errors by delivery partner.</p>
+          <p>The dashboard showed that one partner's API rejected items with emoji in the name, which was 30% of all beta errors. We fixed it before launch.</p>
+          <p class="result"><strong>Result:</strong> rolled out to 3,200 restaurants in six months, and menu-related support tickets dropped 45%.</p>
+        </article>
+
+        <article class="card">
+          <span class="meta">Small Business Tech Club · 2025 to now</span>
+          <h3>Software office hours for local owners</h3>
+          <p>I co-founded a monthly office hours where MBA students help local small business owners pick and set up software (bookkeeping, scheduling, point of sale). Students sign up in pairs; owners book a 45 minute slot. We keep a shared guide of the tools we recommend and why, now 30 pages and updated every semester.</p>
+          <p class="result"><strong>So far:</strong> 9 sessions, 61 businesses helped, 48 student volunteers.</p>
+          <p>What I learned: most owners don't need more features, they need someone to switch off the ones they don't use.</p>
+        </article>
+
+        <article class="card">
+          <span class="meta">Side project · 2024</span>
+          <h3>A pricing sheet for my aunt's bakery</h3>
+          <p>My aunt priced everything by feel. I built her a Google Sheet that works out the cost of each recipe from ingredient prices and labour time, and flags items selling below a 60% margin target.</p>
+          <p>It showed that her best-selling cinnamon rolls were priced at a loss once butter prices went up. She raised the price by 75 cents and nobody complained.</p>
+          <p class="result"><strong>Result:</strong> the sheet now covers 34 recipes, she updates ingredient prices once a month, and I shared a cleaned-up template with 12 other small bakery owners through a local business group.</p>
+          <ul class="tags"><li>Google Sheets</li></ul>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <h2 id="contact-title">Contact</h2>
+      <p class="section-lead">I'm looking for product roles at companies that serve small and medium businesses, starting summer 2027. I'd be glad to hear from you.</p>
+
+      <div class="contact-card">
+        <dl>
+          <div>
+            <dt>Email</dt>
+            <dd><a href="mailto:daniel.osei@example.com">daniel.osei@example.com</a></dd>
+          </div>
+          <div>
+            <dt>LinkedIn</dt>
+            <dd><a href="https://linkedin.com/in/example-daniel-osei" rel="noopener">linkedin.com/in/example-daniel-osei</a></dd>
+          </div>
+          <div>
+            <dt>Resume</dt>
+            <dd>Available on request</dd>
+          </div>
+        </dl>
+      </div>
+
+      <p class="section-lead" style="margin:24px 0 0">Outside work: I bake sourdough most weekends, play pickup basketball, and I'm slowly learning to fix old bikes.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Daniel Osei</div>
+</footer>
+
+</body>
+</html>
