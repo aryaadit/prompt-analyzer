@@ -1,0 +1,29 @@
+# Comparison: BrightPath, Clearwater, Second Chance vs. the Wellspring Fund II thesis
+
+Sources: `thesis.md` and the three profiles in `companies/`. No outside research.
+
+| | **BrightPath Learning** | **Clearwater Cookstoves** | **Second Chance Staffing** |
+|---|---|---|---|
+| **Mission** | AI tutoring app to close the maths and reading achievement gap for grades 3–8 in low-income school districts. | Clean-burning cookstoves for rural families in Kenya and Uganda, to cut smoke-related lung disease and wood/charcoal use. | Jobs and weekly job-coach support for people returning from prison, starting with warehouse and logistics work in OH, MI and IN. |
+| **Impact track record** | Strong on reach: 2.4M students, 1,300 schools, 18M lessons since early 2023 (under 3 years). Outcome evidence is weak. The 92% teacher survey and the 0.3-grade-level gain are both BrightPath's own work, and students chose to use the app. No independent evaluation; one is "on the roadmap for 2027". | Strong on output: 310,000 stoves sold since 2021. The ~40% fuel-use cut comes from Clearwater's own surveys. An independent randomised trial on children's lung health began in 2025, with results due late 2027. No independently checked outcome data yet. | Independent evaluation by Lakeview University (no funding from the company), run in 2025 with a matched comparison group of 1,800 workers. Two years after release, re-arrest was 14% vs 33% and employment 71% vs 38%. Seven years of operating data; 4,200 people placed. |
+| **Cost-effectiveness** | Not shown. | Not shown. | $2,100 per person still employed after one year, against about $6,500 for publicly funded reentry programmes in the same states. |
+| **Business model** | Annual district licences at $4 per student, mostly paid from federal low-income school funds. ARR is $9.6M (up from $3.1M). About 88% of revenue is district contracts and the rest is foundation pilot grants. | Stove sales (about $35, paid in instalments by mobile money), carbon credits, and grants. Of $3.4M revenue, 30% is stove sales, 15% carbon credits and 55% grants, so about 45% is earned. | Staffing agency: employers pay an hourly fee on top of wages, and part of the fee funds job coaches. Of $14.2M revenue, 91% is fees and 9% is a state grant. Each new employer contract places more people. |
+| **Does impact grow with revenue?** | Partly. Revenue is per licence, but usage drops sharply after two months in many schools, so more licences don't reliably mean more learning. | Partly. Sales don't equal use, and use drops if spare parts are unavailable. | Yes, directly. Revenue and people placed move together. |
+| **Team** | CEO Kyle Brennan and CTO Arjun Mehta are former social-media ML engineers who started out volunteering as tutors. Neither has worked in schools. 64 staff. | CEO Amina Wanjiru grew up cooking over an open fire in rural western Kenya and trained as an engineer. CFO Tom Feld is a former consultant who built the carbon business. 140 staff, mostly sales. | CEO Marcus Reyes served six years in state prison and then rose to operations manager before founding the company. COO Danielle Okafor ran county workforce programmes. 85 staff, including 40 job coaches, half of them formerly incarcerated. |
+| **The round** | $12M Series A at $70M pre-money. Investors are sought for $1–2M tickets. | $2M seed at $15M pre-money, for a second factory. | $2.5M at $18M pre-money, to open PA and IL offices. Looking for a lead. |
+| **Key risks** | Federal funding renewal in 2027. Districts want proof of learning gains before renewing, and BrightPath has none independently. Usage drop-off. | Volatile carbon prices. One agency's grant is 30% of revenue and is up for renewal next year. Stove abandonment without spare parts. Grant dependence overall. | Warehouse hiring falls in a recession. Two employers are 30% of revenue. Growth depends on hiring enough good job coaches. |
+
+## Fit against the thesis criteria
+
+| Criterion | BrightPath | Clearwater | Second Chance |
+|---|---|---|---|
+| Independently verified outcomes, 3+ years | ✗ none | ✗ trial pending (2027) | ✓ university evaluation (see caveat below) |
+| Cost per outcome below the norm | ? not shown | ? not shown | ✓ $2,100 vs ~$6,500 |
+| 60%+ earned revenue | ✓ ~88% | ✗ ~45% | ✓ 91% |
+| Impact grows with revenue | ~ weak | ~ weak | ✓ |
+| Founder close to the problem | ✗ | ✓ | ✓ |
+| Check $1–3M at ≤ $25M pre-money | ✗ $70M pre | ✓ $15M | ✓ $18M |
+
+## Recommendation
+
+**Second Chance Staffing** is the only one of the three that fits the thesis, and it meets every criterion. It has independent, university-run evidence of changed outcomes (re-arrest 14% vs 33%, employment 71% vs 38%). Its cost per person employed is about a third of the public-programme average. 91% of its revenue is earned, and its impact grows with each new employer contract. Its CEO has lived experience of prison. The $2.5M ask at $18M pre-money is inside our check size and valuation cap. BrightPath and Clearwater both fail the thesis's core test, since neither has independently verified outcomes. The thesis says to pass on those "however large" the reach, and BrightPath's valuation also sits far above the $25M cap. Clearwater is worth watching: its founder fits and its trial reports in late 2027, but it earns only about 45% of revenue. Before committing to Second Chance, diligence should check two things. The first is that the evaluation uses a matched comparison rather than a randomised design, so selection effects are possible. The second is whether the independent data covers the full three-year requirement, since the study followed workers for two years after release and the profile doesn't say how many years of outcomes it spans. Concentration in two employers (30% of revenue) and recession exposure are the main commercial risks.
