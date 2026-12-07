@@ -1,8 +1,8 @@
 {
-  "name": "expenses-lean-3-anna",
+  "name": "expenses-lean-1-anna",
   "task": "expenses",
   "version": "lean",
-  "run": 3,
+  "run": 1,
   "who": "Anna",
   "started": "2026-12-05T16:46:42.138-05:00",
   "finished": "2026-12-05T16:49:06.987-05:00",
