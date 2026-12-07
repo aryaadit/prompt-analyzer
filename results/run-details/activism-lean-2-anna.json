@@ -1,0 +1,17 @@
+{
+  "name": "activism-lean-2-anna",
+  "task": "activism",
+  "version": "lean",
+  "run": 2,
+  "who": "Anna",
+  "started": "2026-12-06T20:13:48.488-05:00",
+  "finished": "2026-12-06T20:15:13.800-05:00",
+  "practice": false,
+  "prompt": "Using mandate.md, assess each company in companies/ as an activist target: the case, what to push management to do, and what could go wrong. Then recommend the best target and why, in a short paragraph. Save as activism-memo.md.",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "session_id": "8853895f-7088-41e1-b52b-1ed2ce141d53",
+  "total_usd": 0.1692305,
+  "check_this": false,
+  "check_reasons": []
+}
