@@ -1,0 +1,17 @@
+{
+  "name": "companies-lean-3-anna",
+  "task": "companies",
+  "version": "lean",
+  "run": 3,
+  "who": "Anna",
+  "started": "2026-12-06T20:01:54.749-05:00",
+  "finished": "2026-12-06T20:03:02.897-05:00",
+  "practice": false,
+  "prompt": "Compare the three social ventures in companies/ in a table on mission, impact track record, business model, team, and risks. Then recommend, in a short paragraph, which fits thesis.md best and why. Use only these files, no web search. Save as comparison.md.",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "session_id": "1d2cc65c-018a-4f7f-aa33-812b8c703779",
+  "total_usd": 0.14115,
+  "check_this": false,
+  "check_reasons": []
+}
