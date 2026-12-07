@@ -2,6 +2,8 @@
 
 An itemized receipt for an AI agent session, plus a leaner rerun that compares cost and quality.
 
+**Demo video and results: [aditarya.com/projects/prompt-analyzer](https://www.aditarya.com/projects/prompt-analyzer/)**
+
 Group project for B8609 Generative AI for Business (Columbia Business School, Fall 2026).
 Track: Build It for Yourself. Team: Adit Arya, Anna Liedtke, Reid Yankowski.
 Presentation: Wednesday, December 9, 2026.
